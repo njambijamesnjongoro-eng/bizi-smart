@@ -32,6 +32,7 @@ input,select,textarea{font-family:inherit;font-size:.9rem}
 .nav-item:hover{background:var(--card);color:var(--text)}
 .nav-item.active{background:linear-gradient(135deg,rgba(99,102,241,.15),rgba(139,92,246,.1));color:var(--primary);font-weight:600}
 .nav-item svg{flex-shrink:0;width:20px;height:20px}
+.nav-icon{display:inline-flex;align-items:center;justify-content:center;min-width:36px;height:28px;padding:0 8px;border-radius:999px;background:rgba(99,102,241,.14);font-size:.7rem;font-weight:800;letter-spacing:.05em}
 .sidebar-footer{padding:16px;border-top:1px solid var(--border)}
 .user-info{display:flex;align-items:center;gap:10px}
 .user-avatar{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--primary),var(--accent));display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.8rem;flex-shrink:0}
@@ -156,6 +157,7 @@ tr:hover td{background:rgba(99,102,241,.04)}
 .pay-btn{padding:14px;border-radius:var(--radius-sm);font-weight:700;font-size:1rem;border:none;color:#fff;display:flex;align-items:center;justify-content:center;gap:8px}
 .pay-mpesa{background:linear-gradient(135deg,#4caf50,#2e7d32)}
 .pay-cash{background:linear-gradient(135deg,var(--primary),#8b5cf6)}
+.pay-credit{background:linear-gradient(135deg,#f59e0b,#ea580c)}
 
 /* CHART */
 .chart-container{position:relative;height:280px}
@@ -199,6 +201,32 @@ tr:hover td{background:rgba(99,102,241,.04)}
 .tab:hover{color:var(--text)}
 .notification-panel{position:absolute;top:56px;right:0;width:360px;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);z-index:300;display:none}
 .notification-panel.show{display:block}
-.notif-item{padding:14px 16px;border-bottom:1px solid var(--border);display:flex;gap:10px}
+.notification-head{display:flex;justify-content:space-between;align-items:flex-start;padding:16px;border-bottom:1px solid var(--border);gap:12px}
+.notification-head p{color:var(--text-muted);font-size:.8rem;margin-top:4px}
+.notification-list{max-height:320px;overflow:auto}
+.notif-item{padding:14px 16px;border-bottom:1px solid var(--border);display:flex;gap:10px;width:100%;background:none;border-left:none;border-right:none;border-top:none;text-align:left;color:inherit}
+.notif-item.unread{background:rgba(99,102,241,.08)}
 .notif-item:last-child{border-bottom:none}
-.notif-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0;margin-top:6px}
+.notif-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0;margin-top:6px;background:var(--primary)}
+.notif-dot.warning{background:var(--warning)}
+.notif-dot.danger{background:var(--danger)}
+.notif-dot.success{background:var(--success)}
+.notif-copy p{color:var(--text-muted);font-size:.82rem;margin:6px 0}
+.notif-copy small{color:var(--text-dim)}
+.notif-card{padding:16px;border:1px solid var(--border);border-radius:var(--radius-sm);background:rgba(15,23,42,.5)}
+.notif-card.unread{border-color:rgba(99,102,241,.35);background:rgba(99,102,241,.08)}
+.notification-feed{display:flex;flex-direction:column;gap:12px}
+.metric-row{display:flex;justify-content:space-between;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--border);gap:12px}
+.metric-row:last-child{border-bottom:none;padding-bottom:0}
+.metric-row p{margin-top:4px;color:var(--text-muted);font-size:.82rem}
+.debt-list{display:flex;flex-direction:column}
+.api-stack{display:flex;flex-direction:column;gap:12px}
+.api-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.api-row{padding:14px;border:1px solid var(--border);border-radius:var(--radius-sm);background:rgba(15,23,42,.42)}
+.api-row p{margin:10px 0 6px;color:var(--text-muted);font-size:.86rem}
+.api-row small{color:var(--text-dim)}
+.security-note{padding:14px;border-radius:var(--radius-sm);background:rgba(6,182,212,.08);border:1px solid rgba(6,182,212,.2);color:var(--text-muted)}
+.timeline{display:flex;flex-direction:column;gap:12px}
+.timeline-item{padding:14px;border:1px solid var(--border);border-radius:var(--radius-sm);background:rgba(15,23,42,.4)}
+.timeline-item p{margin-top:8px;color:var(--text-muted);font-size:.86rem}
+.timeline-item small{display:inline-block;margin-top:10px}
